@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@keyframes infinite-scroll {
+  from { transform: 
+    translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.slick-dots {
+  bottom: -40px;
+}
+.slick-dots li {
+  margin: 0 4px;
+}
+.slick-dots li button:before {
+  content: '';
+  color: transparent;
+  opacity: 0.5;
+  font-size: 8px;
+  /* border: 1px solid white; */
+  border-radius: 100%;
+  width: 8px;
+  height: 8px;
+}
+.slick-dots li.slick-active button:before {
+  background-color: #3b82f6;
+  opacity: 1;
+  border: none;
+}
+
+.css-1xc3v61-indicatorContainer{
+  padding: 0px !important;
+  -webkit-transition: none !important;
+  transition: none !important;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+body{
+  background-color: black;
+}
+.content-container {
+  min-height: 100vh;
+  height: auto;
+
+  /* margin: auto; */
+}
+body {
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  box-shadow: 0 0 0px 1000px transparent inset !important;
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff;
+  transition: background-color 9999s ease-in-out 0s;
+}
+@media screen and (min-width: 300px) and (max-width: 768px) {
+  .css-8akrpk {
+    overflow: visible !important;
+  }
+}
+
